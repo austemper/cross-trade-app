@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-09-25 18:12",
-    "script": "update_prices",
-    "status": "success",
-    "message": "297銘柄の株価を更新 (取得成功: 297/315)"
-  },
-  {
     "timestamp": "2026-09-28 18:11",
     "script": "update_prices",
     "status": "success",
@@ -298,5 +292,11 @@
     "script": "update_prices",
     "status": "success",
     "message": "288銘柄の株価を更新 (取得成功: 288/315)"
+  },
+  {
+    "timestamp": "2026-12-04 18:29",
+    "script": "update_prices",
+    "status": "success",
+    "message": "289銘柄の株価を更新 (取得成功: 289/315)"
   }
 ]
