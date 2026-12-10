@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-10-01 07:08",
-    "script": "update_stocks",
-    "status": "error",
-    "message": "Page.goto: net::ERR_INTERNET_DISCONNECTED at https://kurosan99.tokyo/15851/\nCall log:\n  - navigating to \"https://kurosan"
-  },
-  {
     "timestamp": "2026-10-01 18:02",
     "script": "update_prices",
     "status": "error",
@@ -298,5 +292,11 @@
     "script": "update_prices",
     "status": "success",
     "message": "289銘柄の株価を更新 (取得成功: 289/315)"
+  },
+  {
+    "timestamp": "2026-12-10 18:12",
+    "script": "update_prices",
+    "status": "success",
+    "message": "299銘柄の株価を更新 (取得成功: 299/315)"
   }
 ]
